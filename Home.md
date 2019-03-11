@@ -1,6 +1,7 @@
 # Reports
 
 **1.** [Active Children List](https://github.com/OpenCHS/calcutta-kids/wiki#active-children-list)
+**2.** [Immunization Due List](https://github.com/OpenCHS/calcutta-kids/wiki#immunization-due-list)
 
 ## Active Children List
 
@@ -24,11 +25,7 @@ List of all children enrolled in the child program in a given period by age grou
 |Weight for age status| Weight for age status (Normal/Mild – 1, Moderate – 2 & Severe – 3)|
 
 
-
 ***
-
-**2.** [Immunization Due List](https://github.com/OpenCHS/calcutta-kids/wiki#immunization-due-list)
-
 ## Immunization Due List
 
 ### Criteria / Logic for data
