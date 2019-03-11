@@ -1,6 +1,6 @@
 # Reports
 
-**1.** [Active Children List](https://github.com/OpenCHS/calcutta-kids/wiki#active-children-list)
+**1.** [Active Children List](https://github.com/OpenCHS/calcutta-kids/wiki#active-children-list) .  
 **2.** [Immunization Due List](https://github.com/OpenCHS/calcutta-kids/wiki#immunization-due-list)
 
 ## Active Children List
