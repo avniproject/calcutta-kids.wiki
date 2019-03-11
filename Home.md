@@ -44,10 +44,10 @@ An immunization is due if
 |:--------|-----|
 |Area||
 |MyChi ID||
-|Full Name|Name of child|
-|Date of Birth|Date of birth of child|
-|Address|Address|
-|Phone Number|Phone number|
-|Mother's Name|Mother's Name|
+|Full Name||
+|Date of Birth||
+|Address||
+|Phone Number||
+|Mother's Name||
 |Status| Status of immunization (Due, Critical, Overdue or Expired)|
 |Vaccinations| List of vaccinations separated by the "|" symbol for this status |
