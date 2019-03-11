@@ -6,7 +6,7 @@
 
 ### Criteria / Logic for data
 
-DList of all children enrolled in the child program in a given period by age group (0-6, 7-12, 13-36) and growth status (Normal/Mild, Moderate & Severe).
+List of all children enrolled in the child program in a given period by age group (0-6, 7-12, 13-36) and growth status (Normal/Mild, Moderate & Severe).
 
 **Title of Report in Metabase:** [Active Children List](https://reporting.openchs.org/question/319)
 
