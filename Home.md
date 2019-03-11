@@ -30,7 +30,11 @@ List of all children enrolled in the child program in a given period by age grou
 
 ### Criteria / Logic for data
 
-List of all children who are due for immunization as of today. 
+List of all children who are due for immunization as of today. When is immunization due?   
+An immunization is due if
+ - It is not dependent on a previous immunization, and today falls between the due start and end dates. 
+ - It is dependent on a previous immunization, the previous immunization is complete, and today falls between due start day and due end day as compared to the actual completion date of the dependent immunization. 
+ - It is dependent on a previous immunization that is expired, and the current date has passed the minimum age required for this to be administered and less than the duration for which it can remain due. 
 
 **Title of Report in Metabase:** [Immunization Due List](https://reporting.openchs.org/question/306)
 
