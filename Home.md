@@ -6,6 +6,8 @@
 
 **3.** [Monthly Board Meeting Report](https://github.com/OpenCHS/calcutta-kids/wiki/Home/#board-meeting-reportindicators-for-monthly-board)
 
+**4.** [Monthly Report - Count of Moderate Faltering Children](https://github.com/OpenCHS/calcutta-kids/wiki/Home/#monthly-report---count-of-moderate-faltering-children)
+
 
 ## Active Children List
 
@@ -60,7 +62,7 @@ An immunization is due if
 
 ## Board Meeting Report
 
-### Criteria / Logic for data
+### Context / Purpose of the report
 
 List of indicators for Monthly Board Meeting.
 
@@ -113,3 +115,20 @@ List of indicators for Monthly Board Meeting.
 |Number of children graduating in severe status|Program - Child. Last calculated Weight for Age grade  = 3  AND age >= 3yrs in that time period and exit date > selected end_date|
 |Number of children who are fully immunized|Program - Child count all children of  age >= 3yrs in that time period AND has no due vaccinations AND exit date > selected end_date|
 
+
+## Monthly Report - Count of Moderate Faltering Children
+
+### Context / Purpose of the report
+
+For monthly staff meeting discussions
+
+**Title of Report in Metabase:** [Monthly Report - Count of Moderate Faltering Children](https://reporting.openchs.org/question/325)
+
+### Columns (along with logic for columns except the basic ones):
+
+|Column|Description|
+|:--------|-----|
+|Area|Catchment name|
+|Number of Moderate faltering children in GMP|Count of children present (not exited) in the child program in the selected period whose weight was taken in that period (child GMP) and WFA status as of that encounter = 2 and faltering = yes|
+|Out of them No. of moderately faltering newly comes from Mild/Normal|Program - Child Form - Child GMP Latest weight for age = weight for age from the GMP encounter whose encounter_date_time falls within the selected date range Previous weight for age = weight for age from the last GMP encounter at any time prior to the selected month Count all children whose latest weight for age = 2 and faltering status – yes and previous weight for age = 1|
+|No. of new children registered as moderate|count of children whose enrolment date is between the selected date and GMP encounter date is between the selected date and exit date > encounter date and WFA from GMP encounter = 2|
