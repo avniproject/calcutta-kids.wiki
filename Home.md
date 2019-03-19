@@ -4,7 +4,7 @@
 
 **2.** [Immunization Due List](https://github.com/OpenCHS/calcutta-kids/wiki#immunization-due-list)
 
-**3.** [Monthly Board Meeting Report](https://github.com/OpenCHS/calcutta-kids/wiki/Home/#board-meeting-reportindicators-for-monthly-board)
+**3.** [Monthly Board Meeting Report](https://github.com/OpenCHS/calcutta-kids/wiki#board-meeting-report)
 
 **4.** [Monthly Report - Count of Moderate Faltering Children](https://github.com/OpenCHS/calcutta-kids/wiki/Home/#monthly-report---count-of-moderate-faltering-children)
 
