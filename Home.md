@@ -1,8 +1,10 @@
 # Reports
 
-**1.** [Active Children List](https://github.com/OpenCHS/calcutta-kids/wiki#active-children-list) .  
+**1.** [Active Children List](https://github.com/OpenCHS/calcutta-kids/wiki#active-children-list)
+
 **2.** [Immunization Due List](https://github.com/OpenCHS/calcutta-kids/wiki#immunization-due-list)
-**2.** [Monthly Board Meeting Report](https://github.com/OpenCHS/calcutta-kids/wiki/Home/#board-meeting-reportindicators-for-monthly-board)
+
+**3.** [Monthly Board Meeting Report](https://github.com/OpenCHS/calcutta-kids/wiki/Home/#board-meeting-reportindicators-for-monthly-board)
 
 
 ## Active Children List
@@ -56,7 +58,7 @@ An immunization is due if
 
 
 
-## [Board Meeting Report]Indicators for monthly board
+## Board Meeting Report
 
 ### Criteria / Logic for data
 
