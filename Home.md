@@ -2,6 +2,8 @@
 
 **1.** [Active Children List](https://github.com/OpenCHS/calcutta-kids/wiki#active-children-list) .  
 **2.** [Immunization Due List](https://github.com/OpenCHS/calcutta-kids/wiki#immunization-due-list)
+**2.** [Monthly Board Meeting Report](https://github.com/OpenCHS/calcutta-kids/wiki/Home/#board-meeting-reportindicators-for-monthly-board)
+
 
 ## Active Children List
 
@@ -51,3 +53,61 @@ An immunization is due if
 |Mother's Name||
 |Status| Status of immunization (Due, Critical, Overdue or Expired)|
 |Vaccinations| List of vaccinations separated by the "|" symbol for this status |
+
+
+
+## [Board Meeting Report]Indicators for monthly board
+
+### Criteria / Logic for data
+
+List of indicators for Monthly Board Meeting.
+
+**Title of Report in Metabase:** [Monthly Board Meeting Report](https://reporting.openchs.org/question/324)
+
+### Rows (along with logic for columns except the basic ones):
+
+|Rows|Description|
+|:--------|-----|
+|Total number of registered children in program till  the above month|Program - Child, count of children whose exit date > selected end date |
+|Total number of Pregnant Women in program up-to the above month|Number of women currently enrolled in the pregnancy program within that date range exit date time > selected end date|
+|Number of new child registration during this month|Enrollment date in the child program falls within the selected date range and exit date time > enrollment date time|
+|Number of new Pregnant Women registration during this month| Enrollment date in the pregnancy program is within the selected date range and exit date time > enrollment date time|
+|Number of Male children registered in this month|Enrollment date in the child program is within the selected date range and gender = male and and exit date time > enrollment date time|
+|Number of Female children registered in this month|Enrollment date in the child program is within the selected date range and gender = female and exit date time > enrollment date time|
+|Total attendance at Growth Monitoring Promotion (GMP) - Pregnant Women|count of all ANC GMPs where encounter_date_time falls within the selected period and and exit date time > encounter_date_time |
+|Total attendance at Growth Monitoring Promotion (GMP) - Child| count of all Child GMPs where encounter_date_time falls within the selected period and exit date time > encounter_date_time|
+|Monthly Immunization Shots Due|Program - Child Number of immunizations due in this period|
+|Monthly Immunization Shots Attendance |program - Child Number of immunizations given in this period|
+|Number of Low Birth Weight babies born to CK|program - child, Form - Child enrollment, Question - Was mother associated with CK during Pregnancy? Answer = Yes Form - birth form, fields - date of birth and birth weight|
+|Number of CK babies born with birth weight of 2.5 kgs and above|program - child, Form - Child enrollment, Question - Was mother associated with CK during Pregnancy? Answer = Yes, Form - birth form, fields - date of birth and birth weight|
+|Number of LBW babies born without CKT's intervention|program - child, Form - Child enrollment, Question - Was mother associated with CK during Pregnancy? Answer = No, Form - birth form, fields - date of birth and birth weight|
+|Number of severely malnourished children|program - child, last calculated weight for age = 3, exit date > selected end date|
+|Number of severe children of last GMP who graduated to moderate this month|Program - Child, Form - Child GMP Latest weight for age = weight for age from the GMP encounter whose encounter_date_time falls within the selected date range, Previous weight for age = weight for age from the last GMP encounter at any time prior to the selected month. Count all children whose latest weight for age = 2 and previous weight for age = 3|
+|Number of moderate children of last GMP who graduate to Mild this month|Program - Child, Form - Child GMP Latest weight for age = weight for age from the GMP encounter whose encounter_date_time falls within the selected date range, Previous weight for age = weight for age from the last GMP encounter at any time prior to the selected month. Count all children whose latest weight for age = 1 and previous weight for age = 2|
+|Number of Mild children of last GMP who graduate to Normal this month|Program - Child, Form - Child GMP, Latest weight for age = weight for age from the GMP encounter whose encounter_date_time falls within the selected date range, Previous weight for age = weight for age from the last GMP encounter at any time prior to the selected month, Count all children whose latest weight for age = 0 and previous weight for age = 1|
+|Total Number of PNCs completed - Mother|count all encounters of types = PNC, Where encounter_date_time falls between the selected date range and exit_date_time > encounter_date_time|
+|Total Number of PNCs completed on time - Mother|count all encounters of types = PNC Where encounter_date_time falls between the selected date range and exit_date_time > encounter_date_time and encounter_date_time falls within the earliest_visit_date_time and max_visit_date time|
+|Total Number of PNCs completed - Child|count all encounters of type = Child PNC Where encounter_date_time falls between the selected date range and exit_date_time > encounter_date_time|
+|Total Number of PNCs completed on time - Child|"count all encounters of types = Child PNC Where encounter_date_time falls between the selected date range and exit_date_time > encounter_date_time and encounter_date_time falls within the earliest_visit_date_time and max_visit_date time|
+|Out of them, Number of facility based deliveries|Form – Delivery No of institutional deliveries = count where start date <= date of delivery <= end date AND place of delivery NOT IN (Home in FB, Home outside FB, Other) and exit date time > date_of_delivery|
+|Number of women who faced birth complications(like, miscarriage, abortion, still births)|Form -  Delivery ,Question - Delivery Outcome, Answers =  (stillbirths, Early Neonatal death within first 24 Hours of birth), where Date of delivery falls within the selected date range + Form - Abortion form, where date of abortion falls within the date range|
+|Number of women who started breastfeeding within 24 hours of delivery|Form - child pnc, Question - How soon did the child start breastfeeding after delivery?, Answers IN (Within 1 hour, Within 24 hours)"|
+|Number of children who have been fed colostrum|Program – Child, Form – Child PNC, Question – Did the baby receive colostrum (first milk)?, Answer – Yes|
+|Number of women who died during child birth|Form – Delivery Form, Question – Delivery complication, Answer = Maternal Death|
+|Number of mothers who received curative treatment|Program – mother, Form – Doctor visit. Count all unique mothers who had 1 or more doctor visit encounters for mother program where all encounter_date_time were within the selected period and exit_date > encounter_date_time|
+|Number of pregnant women who received curative treatment|Program – Pregnancy, Form – Doctor visit. Count all unique pregnant women who had 1 or more encounters of type IN (Doctor checkup, ANC doctor checkup) for pregnancy program and encounter_date_time was within the selected period and exit_date > encounter_date_time|
+|Number of children who exclusively breastfed for six months|Program - Child, Form: Child home visit. Question - Are you feeding your child any other liquid?, Answer = No|
+|Every month how many children are exclusively breastfed |Program - Child, Form: Child home visit, Question - Are you feeding your child any other liquid?, Answer = No|
+|Number of children diagnosed with ARI|Program – Child , Form – Doctor visit, Question – Health problem / Classification, Answer – Respiratory. Logic  – count of all unique children with at least 1 encounter of type “Doctor visit” AND program = child and answer to the question above. start date <= encounter_date_time <= end_date"|
+|Number of children diagnosed with gastrointestinal problems|Program – Child , Form – Doctor visit, Question – Health problem / Classification, Answer – Gastrointestinal, Logic  – count of all unique children with at-least 1 encounter of type “Doctor visit” AND program = child and answer to the question above. Start date <= encounter_date_time <= end_date|
+|Number of children with skin problems|Program – Child , Form – Doctor visit, Question – Health problem / Classification, Answer – Dermatological, Logic  – count of all unique children with at-least 1 encounter of type “Doctor visit” AND program = child and answer to the question above. start date <= encounter_date_time <= end_date|
+|Number of diarrhea cases reported at GMP|Program - Child, Form - Child GMP, Question - Diarrhea, Answer = Yes|
+|Number of children  enrolled  as moderate in last month.|Form - Birth form, Question - Birth weight OR Enrollment form, question = current weight If date of birth falls within the selected period, get the weight for age grade from the birth weight and if the weight for age = 2, then include in count. If child is not enrolled at birth (ie birth form is not filled), then take current weight from enrollment form if date of enrollment falls within the selected period. Calculate weight for Age from the the current weight field and if WFA grade  = 2, add it to the count. Exit date should be after date of birth OR Enrollment date|
+|Number of moderately faltering children as of last month's GMP|count all children in the child program whose weight_for_age grade = 2 AND Faltering = Yes  and encounter_date falls within the selected date range and exit date > encounter date|
+|Number of children in mild/normal grade|Program - Child, Most recent Weight for Age grade = 1, Exit date > selected end date|
+|Number of moderate/faltering children who became severe|Program - Child, Form - Child GMP, Latest weight for age = weight for age from the GMP encounter whose encounter_date_time falls within the selected date range. Previous weight for age = weight for age from the last GMP encounter at any time prior to the selected month. Count all children whose latest weight for age = 3 and previous weight for age = 2|
+|Number of children who are underweight (Moderate+severe)|Program - Child, Most recent Weight for Age grade = 2, 3 and Exit date > selected end date|
+|Number of child deaths|from Child Exit form, if reason for exit = death & Date of Death falls within the selected date range|
+|Number of children graduating in severe status|Program - Child. Last calculated Weight for Age grade  = 3  AND age >= 3yrs in that time period and exit date > selected end_date|
+|Number of children who are fully immunized|Program - Child count all children of  age >= 3yrs in that time period AND has no due vaccinations AND exit date > selected end_date|
+
