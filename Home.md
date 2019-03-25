@@ -10,6 +10,8 @@
 
 **5.** [Monthly Report - Count of Severe Faltering Children](https://github.com/OpenCHS/calcutta-kids/wiki/Home/#monthly-report---severe-children-count)
 
+**6.** GMP Report 
+
 
 ## Active Children List
 
@@ -153,3 +155,5 @@ To be shared during the monthly staff meeting
 |Number of Severe faltering children|Count of children present (not exited) in the child program in the selected period whose weight was taken in that period (child GMP) and WFA status as of that encounter = 3 and faltering = yes|
 |Out of them No. of Severe newly comes from Moderate/Mild/Normal|Program - Child Form - Child GMP Latest weight for age = weight for age from the GMP encounter whose encounter_date_time falls within the selected date range Previous weight for age = weight for age from the last GMP encounter at any time prior to the selected month Count all children whose latest weight for age = 3 and previous weight for age = 2 or 1|
 |Out of them No. of new children registered as severe|Count of children enrolled (not exited) in the child program in the selected period and whose weight was taken in that period (child GMP) and WFA status as of that encounter = 3|
+
+## GMP Report 
