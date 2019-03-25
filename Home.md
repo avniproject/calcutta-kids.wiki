@@ -10,8 +10,7 @@
 
 **5.** [Monthly Report - Count of Severe Faltering Children](https://github.com/OpenCHS/calcutta-kids/wiki/Home/#monthly-report---severe-children-count)
 
-**6.** GMP Report 
-
+**6.** [GMP Report](https://github.com/OpenCHS/calcutta-kids/wiki#gmp-report)
 
 ## Active Children List
 
