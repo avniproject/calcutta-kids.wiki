@@ -156,3 +156,23 @@ To be shared during the monthly staff meeting
 |Out of them No. of new children registered as severe|Count of children enrolled (not exited) in the child program in the selected period and whose weight was taken in that period (child GMP) and WFA status as of that encounter = 3|
 
 ## GMP Report 
+
+### Criteria / Logic for data
+
+
+
+**Title of Report in Metabase:** GMP Report (https://reporting.openchs.org/question/336)
+
+### Columns (along with logic for columns except for the basic ones): 
+
+|Column|Description|
+|:--------|-----|
+|Area||
+|MyChi ID||
+|Full Name||
+|Date of Birth||
+|Address||
+|Phone Number||
+|Mother's Name||
+|Status| Status of immunization (Due, Critical, Overdue or Expired)|
+|Vaccinations| List of vaccinations separated by the "|" symbol for this status |
