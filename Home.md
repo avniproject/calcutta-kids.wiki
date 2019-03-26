@@ -164,12 +164,20 @@ All the cases scheduled in a date range are there and out of scheduled for how m
 
 |Column|Description|
 |:--------|-----|
-|Program Name||
-|Area||
-|Encounter||
-|Scheduled||
-|Weighted (Completed)||
-|Canceled||
-|Present||
-|Absent for GMP||
-|Away at Village||
+|Program Name|Name of the program like child, pregnancy etc.|
+|Area| Area of CK programs|
+|Encounter|Name of program encounter|
+|Scheduled|How many encounters are scheduled for that encounter in given date range|
+|Weighted (Completed)|No of encounters that are done or weight is taken in case of GMP|
+|Canceled|No of encounter that are cancelled in the given date range|
+|Present| Number of indivuduals present in the community during GMP visit (i.e. not away at village)|
+|Absent for GMP|Number of individuals that did not came for scheduled encounter|
+|Away at Village|Number of individuals that are not there in the community when the GMP visit was scheduled|
+
+**Filter:** 
+
+Start Date and End Date - 
+
+Encounter -
+
+Area - 
