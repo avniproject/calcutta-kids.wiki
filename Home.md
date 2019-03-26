@@ -168,11 +168,7 @@ To be shared during the monthly staff meeting
 |Column|Description|
 |:--------|-----|
 |Program_name||
-|MyChi ID||
-|Full Name||
-|Date of Birth||
-|Address||
-|Phone Number||
-|Mother's Name||
-|Status| Status of immunization (Due, Critical, Overdue or Expired)|
-|Vaccinations| List of vaccinations separated by the "|" symbol for this status |
+|||
+|||
+|||
+|||
