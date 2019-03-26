@@ -167,8 +167,12 @@ To be shared during the monthly staff meeting
 
 |Column|Description|
 |:--------|-----|
-|Program_name||
-|||
-|||
-|||
-|||
+|Program Name||
+|Area||
+|Encounter||
+|Scheduled||
+|Weighted (Completed)||
+|Canceled||
+|Present||
+|Absent for GMP||
+|Away at Village||
