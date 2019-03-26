@@ -14,13 +14,13 @@
 
 ## Active Children List
 
-### Criteria / Logic for data
+**Criteria / Logic for data**
 
 List of all children enrolled in the child program in a given period by age group (0-6, 7-12, 13-36) and growth status (Normal/Mild, Moderate & Severe).
 
 **Title of Report in Metabase:** [Active Children List](https://reporting.openchs.org/question/319)
 
-### Columns (along with logic for columns except the basic ones):
+**Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
 |:--------|-----|
@@ -34,10 +34,9 @@ List of all children enrolled in the child program in a given period by age grou
 |Weight for age status| Weight for age status (Normal/Mild – 1, Moderate – 2 & Severe – 3)|
 
 
-***
 ## Immunization Due List
 
-### Criteria / Logic for data
+**Criteria / Logic for data**
 
 List of all children who are due for immunization as of today. When is immunization due?   
 An immunization is due if
@@ -47,7 +46,7 @@ An immunization is due if
 
 **Title of Report in Metabase:** [Immunization Due List](https://reporting.openchs.org/question/306)
 
-### Columns:
+**Columns (along with logic for columns except the basic ones)::
 
 |Column|Description|
 |:--------|-----|
@@ -61,17 +60,15 @@ An immunization is due if
 |Status| Status of immunization (Due, Critical, Overdue or Expired)|
 |Vaccinations| List of vaccinations separated by the "|" symbol for this status |
 
-
-
 ## Board Meeting Report
 
-### Context / Purpose of the report
+**Context / Purpose of the report**
 
 List of indicators for Monthly Board Meeting.
 
 **Title of Report in Metabase:** [Monthly Board Meeting Report](https://reporting.openchs.org/question/324)
 
-### Rows (along with logic for columns except the basic ones):
+**Rows (along with logic for columns except the basic ones):**
 
 |Rows|Description|
 |:--------|-----|
@@ -121,13 +118,13 @@ List of indicators for Monthly Board Meeting.
 
 ## Monthly Report - Count of Moderate Faltering Children
 
-### Context / Purpose of the report
+**Context / Purpose of the report**
 
 For monthly staff meeting discussions
 
 **Title of Report in Metabase:** [Monthly Report - Count of Moderate Faltering Children](https://reporting.openchs.org/question/325)
 
-### Columns (along with logic for columns except the basic ones):
+**Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
 |:--------|-----|
@@ -140,13 +137,13 @@ For monthly staff meeting discussions
 
 ## Monthly Report - Severe children count 
 
-### Context / Purpose of the report
+**Context / Purpose of the report**
 
 To be shared during the monthly staff meeting
 
 **Title of Report in Metabase:** [Monthly report - Severe children count](https://reporting.openchs.org/question/326)
 
-### Columns (along with logic for columns except the basic ones):
+**Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
 |:--------|-----|
@@ -157,9 +154,9 @@ To be shared during the monthly staff meeting
 
 ## GMP Report 
 
-### Criteria / Logic for data
+**Criteria / Logic for data:**
 
-
+In this all the cases scheduled in a date range are there and out of scheduled for how many GMP is done. (For pregnancy and Chld both)
 
 **Title of Report in Metabase:** GMP Report (https://reporting.openchs.org/question/336)
 
