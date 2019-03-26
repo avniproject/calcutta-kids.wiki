@@ -176,8 +176,8 @@ All the cases scheduled in a date range are there and out of scheduled for how m
 
 **Filter:** 
 
-Start Date and End Date - 
+Start Date and End Date - User needs to select a date range to see the number of cases scheduled in that date range (select the date range filter is Mandatory)
 
-Encounter -
+Encounter - From this filter user can select for which encounter s/he wants to see the visits
 
-Area - 
+Area - From this filter user can select for which Area s/he wants to see the visits
