@@ -167,7 +167,7 @@ To be shared during the monthly staff meeting
 
 |Column|Description|
 |:--------|-----|
-|Area||
+|Program_name||
 |MyChi ID||
 |Full Name||
 |Date of Birth||
