@@ -156,7 +156,7 @@ To be shared during the monthly staff meeting
 
 **Criteria / Logic for data:**
 
-In this all the cases scheduled in a date range are there and out of scheduled for how many GMP is done. (For pregnancy and Chld both)
+All the cases scheduled in a date range are there and out of scheduled for how many GMP is done. (For pregnancy and Chld both)
 
 **Title of Report in Metabase:** GMP Report (https://reporting.openchs.org/question/336)
 
