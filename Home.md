@@ -25,7 +25,7 @@ List of all children enrolled in the child program in a given period by age grou
 |Column|Description|
 |:--------|-----|
 |Full Name|Name of the child|
-|MyChi ID|Chi ID of child|
+|MyChi ID|MyChi ID of child|
 |Mother's Name|Mother's Name|
 |Mother's MyChi ID| Mother's MyChi ID|
 |Floor|Floor|
