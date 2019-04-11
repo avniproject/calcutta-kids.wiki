@@ -12,6 +12,10 @@
 
 **6.** [GMP Report](https://github.com/OpenCHS/calcutta-kids/wiki#gmp-report)
 
+**7.** Children due for immunization and completed
+
+**8.**
+
 ## Active Children List
 
 **Criteria / Logic for data**
