@@ -10,7 +10,7 @@
 
 **5.** [Monthly Report - Count of Severe Faltering Children](https://github.com/OpenCHS/calcutta-kids/wiki/Home/#monthly-report---severe-children-count)
 
-**6.** [GMP Report](https://github.com/OpenCHS/calcutta-kids/wiki#gmp-report)
+**6.** [Monthly Report - GMP Report](https://github.com/OpenCHS/calcutta-kids/wiki#gmp-report)
 
 **7.** Children due for immunization and completed
 
