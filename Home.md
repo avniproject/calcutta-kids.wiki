@@ -14,7 +14,23 @@
 
 **7.** Monthly Report - Children due for immunization and completed
 
-**8.**
+**8.** Child Visit duelist
+
+**9.** Children turning 3 years as of a particular date
+
+**10.** CK Growth faltering
+
+**11.** CK Severely underweight children
+
+**12.** Community meetup attendance
+
+**13.** Due Visits - Use for Pregnant Women and Mothers
+
+**14.** New enrolment between 2 dates
+
+**15.** SES survey duelist
+
+**16.** User-wise work log.
 
 ## Active Children List
 
