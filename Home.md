@@ -12,7 +12,7 @@
 
 **6.** [Monthly Report - GMP Report](https://github.com/OpenCHS/calcutta-kids/wiki#gmp-report)
 
-**7.** Children due for immunization and completed
+**7.** Monthly Report - Children due for immunization and completed
 
 **8.**
 
