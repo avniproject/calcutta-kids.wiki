@@ -66,17 +66,17 @@ An immunization is due if
 
 **Title of Report in Metabase:** [Immunization Due List](https://reporting.openchs.org/question/306)
 
-**Columns (along with logic for columns except the basic ones)::
+**Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
 |:--------|-----|
-|Area||
-|MyChi ID||
-|Full Name||
-|Date of Birth||
-|Address||
-|Phone Number||
-|Mother's Name||
+|Area|Program Area, where the child belongs to|
+|MyChi ID|myChi ID given to that child|
+|Full Name| Full Name of child|
+|Date of Birth|Date of birth of child|
+|Address|Address of child|
+|Phone Number|Contact Number of given at the time of registration|
+|Mother's Name|Name of Mother of child|
 |Status| Status of immunization (Due, Critical, Overdue or Expired)|
 |Vaccinations| List of vaccinations separated by the "|" symbol for this status |
 
