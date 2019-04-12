@@ -174,6 +174,10 @@ To be shared during the monthly staff meeting
 
 ## Monthly Report GMP Report 
 
+**Context / Purpose of the report**
+
+List of indicators for Monthly Board Meeting.
+
 **Criteria / Logic for data:**
 
 All the cases scheduled in a date range are there and out of scheduled for how many GMP is done. (For pregnancy and Chld both)
@@ -204,7 +208,13 @@ Area - From this filter user can select for which Area s/he wants to see the vis
 
 ## Monthly Report - Immunizations Eligible and completed
 
+**Context / Purpose of the report**
+
+List of indicators for Monthly Staff Meeting.
+
 **Criteria / Logic for data:**
+
+This report takes all the immunisation shots that are due/critical/overdue in the given date range. It also have the date of completion if the vaccine is given in the given date range. 
 
 **Title of Report in Metabase:** [Monthly Report - Immunizations Eligible and Completed](https://reporting.openchs.org/question/323)
 
@@ -218,7 +228,11 @@ Area - From this filter user can select for which Area s/he wants to see the vis
 |||
 |||
 
+**Filter:** 
+
 ## Child Visit duelist
+
+**Context / Purpose of the report**
 
 **Criteria / Logic for data:**
 
@@ -234,7 +248,11 @@ Area - From this filter user can select for which Area s/he wants to see the vis
 |||
 |||
 
+**Filter:** 
+
 ## Children turning 3 years as of a particular date
+
+**Context / Purpose of the report**
 
 **Criteria / Logic for data:**
 
@@ -250,7 +268,11 @@ Area - From this filter user can select for which Area s/he wants to see the vis
 |||
 |||
 
+**Filter:** 
+
 ## CK Growth faltering
+
+**Context / Purpose of the report**
 
 **Criteria / Logic for data:**
 
@@ -266,7 +288,11 @@ Area - From this filter user can select for which Area s/he wants to see the vis
 |||
 |||
 
+**Filter:** 
+
 ## CK Severely underweight children
+
+**Context / Purpose of the report**
 
 **Criteria / Logic for data:**
 
@@ -282,7 +308,13 @@ Area - From this filter user can select for which Area s/he wants to see the vis
 |||
 |||
 
+**Filter:** 
+
 ## Monthly Report - Community meetup attendance
+
+**Context / Purpose of the report**
+
+List of indicators for Monthly staff Meeting.
 
 **Criteria / Logic for data:**
 
@@ -298,7 +330,11 @@ Area - From this filter user can select for which Area s/he wants to see the vis
 |||
 |||
 
+**Filter:** 
+
 ## Due Visits - Use for Pregnant Women and Mothers
+
+**Context / Purpose of the report**
 
 **Criteria / Logic for data:**
 
@@ -314,7 +350,11 @@ Area - From this filter user can select for which Area s/he wants to see the vis
 |||
 |||
 
+**Filter:** 
+
 ## New enrolment between 2 dates
+
+**Context / Purpose of the report**
 
 **Criteria / Logic for data:**
 
@@ -330,7 +370,11 @@ Area - From this filter user can select for which Area s/he wants to see the vis
 |||
 |||
 
+**Filter:** 
+
 ## SES survey duelist
+
+**Context / Purpose of the report**
 
 **Criteria / Logic for data:**
 
@@ -346,7 +390,11 @@ Area - From this filter user can select for which Area s/he wants to see the vis
 |||
 |||
 
+**Filter:** 
+
 ## User-wise work log
+
+**Context / Purpose of the report**
 
 **Criteria / Logic for data:**
 
@@ -361,3 +409,5 @@ Area - From this filter user can select for which Area s/he wants to see the vis
 |||
 |||
 |||
+
+**Filter:** 
