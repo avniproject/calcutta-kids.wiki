@@ -32,6 +32,8 @@
 
 **16.** [User-wise work log](https://github.com/OpenCHS/calcutta-kids/wiki#user-wise-work-log)
 
+**17.** [Monthly Report – Pregnant Woman’s Weight Gain](https://reporting.openchs.org/question/378)
+
 ## Active Children List
 
 **Criteria / Logic for data**
