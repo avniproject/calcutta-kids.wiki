@@ -12,25 +12,25 @@
 
 **6.** [Monthly Report - GMP Report](https://github.com/OpenCHS/calcutta-kids/wiki#gmp-report)
 
-**7.** Monthly Report - Immunizations due and completed
+**7.** [Monthly Report - Immunisation due and completed](https://github.com/OpenCHS/calcutta-kids/wiki#monthly-report---immunizations-due-and-completed)
 
-**8.** Child Visit duelist
+**8.** [Child Visit duelist](https://github.com/OpenCHS/calcutta-kids/wiki#child-visit-duelist)
 
-**9.** Children turning 3 years as of a particular date
+**9.** [Children turning 3 years as of a particular date](https://github.com/OpenCHS/calcutta-kids/wiki#children-turning-3-years-as-of-a-particular-date)
 
-**10.** CK Growth faltering
+**10.** [CK Growth faltering](https://github.com/OpenCHS/calcutta-kids/wiki#ck-growth-faltering)
 
-**11.** CK Severely underweight children
+**11.** [CK Severely underweight children](https://github.com/OpenCHS/calcutta-kids/wiki#ck-severely-underweight-children)
 
-**12.** Monthly Report - Community meetup attendance
+**12.** [Monthly Report - Community meetup attendance](https://github.com/OpenCHS/calcutta-kids/wiki#monthly-report---community-meetup-attendance)
 
-**13.** Due Visits - Use for Pregnant Women and Mothers
+**13.** [Due Visits - Use for Pregnant Women and Mothers](https://github.com/OpenCHS/calcutta-kids/wiki#due-visits---use-for-pregnant-women-and-mothers)
 
-**14.** New enrolment between 2 dates
+**14.**[New enrolment between 2 dates](https://github.com/OpenCHS/calcutta-kids/wiki#new-enrolment-between-2-dates)
 
-**15.** SES survey duelist
+**15.** [SES survey duelist](https://github.com/OpenCHS/calcutta-kids/wiki#ses-survey-duelist)
 
-**16.** User-wise work log.
+**16.** [User-wise work log](https://github.com/OpenCHS/calcutta-kids/wiki#user-wise-work-log)
 
 ## Active Children List
 
