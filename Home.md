@@ -485,3 +485,19 @@ This is the duelist used for planning the visits of pregnant women and mothers
 **Filter:** 
 
 ## Monthly Report – Pregnant Woman’s Weight Gain
+
+**Criteria/Logic for data:**
+
+**Title of Report in Metabase:** [Monthly Report – Pregnant Woman’s Weight Gain](https://reporting.openchs.org/question/378)
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|:--------|-----|
+|||
+|||
+|||
+|||
+|||
+
+**Filter:** 
