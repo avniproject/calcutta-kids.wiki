@@ -153,8 +153,6 @@ For monthly staff meeting discussions
 |Out of them No. of moderately faltering newly comes from Mild/Normal|Program - Child Form - Child GMP Latest weight for age = weight for age from the GMP encounter whose encounter_date_time falls within the selected date range Previous weight for age = weight for age from the last GMP encounter at any time prior to the selected month Count all children whose latest weight for age = 2 and faltering status – yes and previous weight for age = 1|
 |No. of new children registered as moderate|count of children whose enrolment date is between the selected date and GMP encounter date is between the selected date and exit date > encounter date and WFA from GMP encounter = 2|
 
-
-
 ## Monthly Report - Severe children count 
 
 **Context / Purpose of the report**
@@ -214,7 +212,7 @@ List of indicators for Monthly Staff Meeting.
 
 **Criteria / Logic for data:**
 
-This report takes all the immunisation shots that are due/critical/overdue in the given date range. It also have the date of completion if the vaccine is given in the given date range. 
+This report takes all the immunisation shots that are due/critical/overdue in the given date range. It also have the date of completion if the vaccine is given in the given date range. This shows the list of children that are enrolled in the program in the given date range.
 
 **Title of Report in Metabase:** [Monthly Report - Immunizations Eligible and Completed](https://reporting.openchs.org/question/323)
 
@@ -222,17 +220,26 @@ This report takes all the immunisation shots that are due/critical/overdue in th
 
 |Column|Description|
 |:--------|-----|
-|||
-|||
-|||
-|||
-|||
+|Area|Program Area, where the child belongs to|
+|MyChi ID|myChi ID given to that child|
+|Full Name| Full Name of child|
+|Date of Birth|Date of birth of child|
+|Address|Address of child|
+|Mother's Name|Name of Mother of child|
+|Vaccination|Name of due/overdue/critical vaccination|
+|Completed during time period|Whether the vaccination was given in the selected date range (YES/NO)|
+|Completion Date|Date of completion (This will be Empty in case if vaccination is not given in the given date range)|
+|Individula Id|openCHS systemID|
 
 **Filter:** 
 
+From Date & End Date: Date range, in which user wnats to check the eligible and completed immunisations shots.
+
 ## Child Visit duelist
 
-**Context / Purpose of the report**
+**Context/Purpose of the report**
+
+This is used for planning for a week or month that how many visits needs to be done for children in the area.
 
 **Criteria / Logic for data:**
 
@@ -254,6 +261,8 @@ This report takes all the immunisation shots that are due/critical/overdue in th
 
 **Context / Purpose of the report**
 
+This is to know the list of children turning 3 at any given point of time and needs to exited from program.
+
 **Criteria / Logic for data:**
 
 **Title of Report in Metabase:** [Children turning 3 yrs as of a particular date](https://reporting.openchs.org/question/176)
@@ -274,6 +283,8 @@ This report takes all the immunisation shots that are due/critical/overdue in th
 
 **Context / Purpose of the report**
 
+This list gives the faltering children in the area.
+
 **Criteria / Logic for data:**
 
 **Title of Report in Metabase:** [CK Growth Faltering](https://reporting.openchs.org/question/198)
@@ -292,7 +303,9 @@ This report takes all the immunisation shots that are due/critical/overdue in th
 
 ## CK Severely underweight children
 
-**Context / Purpose of the report**
+**Context/Purpose of the report**
+
+This report is used to get the list of severly underweight children as of any given date.
 
 **Criteria / Logic for data:**
 
@@ -336,6 +349,8 @@ List of indicators for Monthly staff Meeting.
 
 **Context / Purpose of the report**
 
+This is the duelist used for planning the visits of pregnant women and mothers
+
 **Criteria / Logic for data:**
 
 **Title of Report in Metabase:** [Due visits - Use for Pregnant Women and Mothers](https://reporting.openchs.org/question/177)
@@ -353,8 +368,6 @@ List of indicators for Monthly staff Meeting.
 **Filter:** 
 
 ## New enrolment between 2 dates
-
-**Context / Purpose of the report**
 
 **Criteria / Logic for data:**
 
@@ -374,8 +387,6 @@ List of indicators for Monthly staff Meeting.
 
 ## SES survey duelist
 
-**Context / Purpose of the report**
-
 **Criteria / Logic for data:**
 
 **Title of Report in Metabase:** [SES Survey due list](https://reporting.openchs.org/question/182)
@@ -393,8 +404,6 @@ List of indicators for Monthly staff Meeting.
 **Filter:** 
 
 ## User-wise work log
-
-**Context / Purpose of the report**
 
 **Criteria / Logic for data:**
 
