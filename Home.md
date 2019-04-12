@@ -259,7 +259,7 @@ It gives the scheduled visits of children in the given date range. It gives all 
 |Date of Birth|Date of birth of child|
 |Address|Address of child|
 |Mother's Name|Name of Mother of child|
-|Phone Number|COntact number given at the time of registration|
+|Phone Number|Contact number given at the time of registration|
 |Floor|Floor of the house of child|
 |Recent WFA Grade|WFA grade of the child in her/his last GMP visit done(This is required to prioritise the visit if the child is in lower grade the visit need to be done)|
 |Recent Faltering Status|Faltering status of the child in her/his last visit done(This is required to prioritise the visit if the child is in severe status the visit need to be done)|
@@ -271,10 +271,15 @@ It gives the scheduled visits of children in the given date range. It gives all 
 **Filter:** 
 
 Date range: Date range in which a user wants to see the scheduled visit.
+
 Encounter: List of all the encounters and user can select any of the encounter from the list
+
 Catchment: List of Catchment where the child belongs to
+
 Grade: User can enter the WFA grade and the list will be filtered based on that
+
 Age Group: The list is divided into three age groups. (A)0-6 months, B)7-12 months and C)13-36 months). User can enter the age group to filter the cases.
+
 Faltering Status: filter based on the last faltering status of children. (YES/NO)
 
 ## Children turning 3 years as of a particular date
