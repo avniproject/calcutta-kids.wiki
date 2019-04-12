@@ -12,7 +12,7 @@
 
 **6.** [Monthly Report - GMP Report](https://github.com/OpenCHS/calcutta-kids/wiki#gmp-report)
 
-**7.** [Monthly Report - Immunisation due and completed](https://github.com/OpenCHS/calcutta-kids/wiki#monthly-report---immunizations-due-and-completed)
+**7.** [Monthly Report - Immunisation Eligible and completed](https://github.com/OpenCHS/calcutta-kids/wiki#monthly-report---immunizations-due-and-completed)
 
 **8.** [Child Visit duelist](https://github.com/OpenCHS/calcutta-kids/wiki#child-visit-duelist)
 
@@ -202,22 +202,162 @@ Encounter - From this filter user can select for which encounter s/he wants to s
 
 Area - From this filter user can select for which Area s/he wants to see the visits
 
-## Monthly Report - Immunizations due and completed
+## Monthly Report - Immunizations Eligible and completed
+
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** [Monthly Report - Immunizations Eligible and Completed](https://reporting.openchs.org/question/323)
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|:--------|-----|
+|||
+|||
+|||
+|||
+|||
 
 ## Child Visit duelist
 
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** [Child Visit Due List](https://reporting.openchs.org/question/207)
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|:--------|-----|
+|||
+|||
+|||
+|||
+|||
+
 ## Children turning 3 years as of a particular date
+
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** [Children turning 3 yrs as of a particular date](https://reporting.openchs.org/question/176)
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|:--------|-----|
+|||
+|||
+|||
+|||
+|||
 
 ## CK Growth faltering
 
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** [CK Growth Faltering](https://reporting.openchs.org/question/198)
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|:--------|-----|
+|||
+|||
+|||
+|||
+|||
+
 ## CK Severely underweight children
+
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** [CK Severely underweight children](https://reporting.openchs.org/question/179)
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|:--------|-----|
+|||
+|||
+|||
+|||
+|||
 
 ## Monthly Report - Community meetup attendance
 
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** [Community meetup Attendance](https://reporting.openchs.org/question/194)
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|:--------|-----|
+|||
+|||
+|||
+|||
+|||
+
 ## Due Visits - Use for Pregnant Women and Mothers
+
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** [Due visits - Use for Pregnant Women and Mothers](https://reporting.openchs.org/question/177)
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|:--------|-----|
+|||
+|||
+|||
+|||
+|||
 
 ## New enrolment between 2 dates
 
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** [New Enrolments between 2 dates](https://reporting.openchs.org/question/173)
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|:--------|-----|
+|||
+|||
+|||
+|||
+|||
+
 ## SES survey duelist
 
-## User-wise work log.
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** [SES Survey due list](https://reporting.openchs.org/question/182)
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|:--------|-----|
+|||
+|||
+|||
+|||
+|||
+
+## User-wise work log
+
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** [User wise Worklog](https://reporting.openchs.org/question/185)
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|:--------|-----|
+|||
+|||
+|||
+|||
+|||
