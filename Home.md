@@ -243,49 +243,77 @@ This is used for planning for a week or month that how many visits needs to be d
 
 **Criteria / Logic for data:**
 
+It gives the scheduled visits of children in the given date range. It gives all the scheduled visits for children like (GMP, Monthly Home Visit, Doctor Checkup followup etc.) It does not show the overdue visits.
+(If we select the past date range it will not show the visit on the list if that is done.)
+
 **Title of Report in Metabase:** [Child Visit Due List](https://reporting.openchs.org/question/207)
 
-**Columns (along with logic for columns except the basic ones):**
+**Columns (along with logic for columns except for the basic ones):**
 
 |Column|Description|
 |:--------|-----|
-|||
-|||
-|||
-|||
-|||
+|Area|Program Area, where the child belongs to|
+|MyChi ID|myChi ID given to that child|
+|Full Name| Full Name of child|
+|Age Group|Age group of the child (A)0-6 months, B)7-12 months and C)13-36 months)|
+|Date of Birth|Date of birth of child|
+|Address|Address of child|
+|Mother's Name|Name of Mother of child|
+|Phone Number|COntact number given at the time of registration|
+|Floor|Floor of the house of child|
+|Recent WFA Grade|WFA grade of the child in her/his last GMP visit done(This is required to prioritise the visit if the child is in lower grade the visit need to be done)|
+|Recent Faltering Status|Faltering status of the child in her/his last visit done(This is required to prioritise the visit if the child is in severe status the visit need to be done)|
+|Encounter|Type of visit that is due|
+|Cancelled On|Date of cancellation in case visit is being cancelled by user|
+|Scheduled On|Date of the visit scheduled|
+|ID|Openchs system ID|
 
 **Filter:** 
+
+Date range: Date range in which a user wants to see the scheduled visit.
+Encounter: List of all the encounters and user can select any of the encounter from the list
+Catchment: List of Catchment where the child belongs to
+Grade: User can enter the WFA grade and the list will be filtered based on that
+Age Group: The list is divided into three age groups. (A)0-6 months, B)7-12 months and C)13-36 months). User can enter the age group to filter the cases.
+Faltering Status: filter based on the last faltering status of children. (YES/NO)
 
 ## Children turning 3 years as of a particular date
 
-**Context / Purpose of the report**
+**Context/Purpose of the report**
 
-This is to know the list of children turning 3 at any given point of time and needs to exited from program.
+This is to know the list of children turning 3 at any given point of time and needs to be exited from the program.
 
-**Criteria / Logic for data:**
+**Criteria/Logic for data:**
+
+This report shows the list of children turning 3 in the given date range. It shows the list of non exited children.
 
 **Title of Report in Metabase:** [Children turning 3 yrs as of a particular date](https://reporting.openchs.org/question/176)
 
-**Columns (along with logic for columns except the basic ones):**
+**Columns (along with logic for columns except for the basic ones):**
 
 |Column|Description|
 |:--------|-----|
-|||
-|||
-|||
-|||
-|||
+|Full Name| Full name of child|
+|Mychi ID|MyChi ID od child|
+|Date of Birth|DOB of child|
+|Household Number|Household number of child's home|
+|Area|Program Area, where the child belongs to|
+|Floor|Floor of child's house|
+|Phone Number|COntact number given at the time of registration|
+|Mother's Name|Name of mother of child|
+|Mother's MyChi ID|MyChi Id of mother|
 
 **Filter:** 
 
+Start Date & End date: User can filter by date range. It will filter out the children that are turning 3 in the given date range.
+
 ## CK Growth faltering
 
-**Context / Purpose of the report**
+**Context/Purpose of the report**
 
 This list gives the faltering children in the area.
 
-**Criteria / Logic for data:**
+**Criteria/Logic for data:**
 
 **Title of Report in Metabase:** [CK Growth Faltering](https://reporting.openchs.org/question/198)
 
@@ -307,7 +335,7 @@ This list gives the faltering children in the area.
 
 This report is used to get the list of severly underweight children as of any given date.
 
-**Criteria / Logic for data:**
+**Criteria/Logic for data:**
 
 **Title of Report in Metabase:** [CK Severely underweight children](https://reporting.openchs.org/question/179)
 
@@ -325,11 +353,11 @@ This report is used to get the list of severly underweight children as of any gi
 
 ## Monthly Report - Community meetup attendance
 
-**Context / Purpose of the report**
+**Context/Purpose of the report**
 
 List of indicators for Monthly staff Meeting.
 
-**Criteria / Logic for data:**
+**Criteria/Logic for data:**
 
 **Title of Report in Metabase:** [Community meetup Attendance](https://reporting.openchs.org/question/194)
 
@@ -347,11 +375,11 @@ List of indicators for Monthly staff Meeting.
 
 ## Due Visits - Use for Pregnant Women and Mothers
 
-**Context / Purpose of the report**
+**Context/Purpose of the report**
 
 This is the duelist used for planning the visits of pregnant women and mothers
 
-**Criteria / Logic for data:**
+**Criteria/Logic for data:**
 
 **Title of Report in Metabase:** [Due visits - Use for Pregnant Women and Mothers](https://reporting.openchs.org/question/177)
 
@@ -369,7 +397,7 @@ This is the duelist used for planning the visits of pregnant women and mothers
 
 ## New enrolment between 2 dates
 
-**Criteria / Logic for data:**
+**Criteria/Logic for data:**
 
 **Title of Report in Metabase:** [New Enrolments between 2 dates](https://reporting.openchs.org/question/173)
 
@@ -387,7 +415,7 @@ This is the duelist used for planning the visits of pregnant women and mothers
 
 ## SES survey duelist
 
-**Criteria / Logic for data:**
+**Criteria/Logic for data:**
 
 **Title of Report in Metabase:** [SES Survey due list](https://reporting.openchs.org/question/182)
 
@@ -405,7 +433,7 @@ This is the duelist used for planning the visits of pregnant women and mothers
 
 ## User-wise work log
 
-**Criteria / Logic for data:**
+**Criteria/Logic for data:**
 
 **Title of Report in Metabase:** [User wise Worklog](https://reporting.openchs.org/question/185)
 
