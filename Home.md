@@ -318,21 +318,45 @@ Start Date & End date: User can filter by date range. It will filter out the chi
 
 This list gives the faltering children in the area.
 
-**Criteria/Logic for data:**
+**Criteria/Logic for data:** 
+
+In this gives the list of all the falter children. It checks the faltering status in the last visit. It has all the non-exited children in the given date range. You can check for falter logic [here](https://openchs.readme.io/docs/growth-faltering-logic). 
 
 **Title of Report in Metabase:** [CK Growth Faltering](https://reporting.openchs.org/question/198)
 
-**Columns (along with logic for columns except the basic ones):**
+**Columns (along with logic for columns except for the basic ones):**
 
 |Column|Description|
 |:--------|-----|
-|||
-|||
-|||
-|||
-|||
+|Area|Program Area, where the child belongs to|
+|MyChi ID|myChi ID given to that child|
+|Full Name| Full Name of child|
+|Age|Age of the child|
+|Date of Birth|Date of birth of child|
+|Gender|Gender of Child|
+|Husband/Father's Name|Father's name of child|
+|Registration Date|date of registration of child in the system|
+|Phone Number|Contact number given at the time of registration|
+|Alternate Phone Number|Alternate Contact number given at the time of registration|
+|First Weight|First weight of child captured in first Anthropometry assessment in the given date range|
+|Recent Weight|Weight of child captured in last Anthropometry assessment in the given date range|
+|Recent Encounter|date of recent encounter|
+|Weight Gain|Total weight gain during the selected date range|
+|First WFA Grade|First WFA grade of child captured during first Anthropometry assessment in the given date range|
+|Recent WFA Grade|WFA grade of child captured in last Anthropometry assessment in the given date range|
+|First WFA status|First WFA status of child captured during first Anthropometry assessment in the given date range|
+|Recent WFA status|WFA status of child captured in last Anthropometry assessment in the given date range|
+|Enrolment Date|date of enrolment of child in child program|
+|Time since enrolment|How much time has been passed since enrollment(in months and years)|
+|Individual ID|OpenCHS syatem ID|
+|Mother's Name|Name of Mother of child|
+|Mother's Mychi ID|Mychi id of mother of child|
 
 **Filter:** 
+
+Start Date & End Date: User can filter the cases by date range.
+
+Catchment Name: Filter by catchment.
 
 ## CK Severely underweight children
 
@@ -355,6 +379,10 @@ This report is used to get the list of severly underweight children as of any gi
 |||
 
 **Filter:** 
+
+Catchment Name:
+
+As of date:
 
 ## Monthly Report - Community meetup attendance
 
