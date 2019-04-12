@@ -201,3 +201,23 @@ Start Date and End Date - User needs to select a date range to see the number of
 Encounter - From this filter user can select for which encounter s/he wants to see the visits
 
 Area - From this filter user can select for which Area s/he wants to see the visits
+
+## Monthly Report - Immunizations due and completed
+
+## Child Visit duelist
+
+## Children turning 3 years as of a particular date
+
+## CK Growth faltering
+
+## CK Severely underweight children
+
+## Monthly Report - Community meetup attendance
+
+## Due Visits - Use for Pregnant Women and Mothers
+
+## New enrolment between 2 dates
+
+## SES survey duelist
+
+## User-wise work log.
