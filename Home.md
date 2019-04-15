@@ -155,7 +155,7 @@ For monthly staff meeting discussions
 |Out of them No. of moderately faltering newly comes from Mild/Normal|Program - Child Form - Child GMP Latest weight for age = weight for age from the GMP encounter whose encounter_date_time falls within the selected date range Previous weight for age = weight for age from the last GMP encounter at any time prior to the selected month Count all children whose latest weight for age = 2 and faltering status – yes and previous weight for age = 1|
 |No. of new children registered as moderate|count of children whose enrolment date is between the selected date and GMP encounter date is between the selected date and exit date > encounter date and WFA from GMP encounter = 2|
 
-## Monthly Report - Severe children count 
+## Monthly Report - Severe Faltering children count 
 
 **Context / Purpose of the report**
 
