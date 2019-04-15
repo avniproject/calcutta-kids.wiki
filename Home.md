@@ -161,7 +161,7 @@ For monthly staff meeting discussions
 
 To be shared during the monthly staff meeting
 
-**Title of Report in Metabase:** [Monthly report - Severe children count](https://reporting.openchs.org/question/326)
+**Title of Report in Metabase:** [Monthly report - Severe Faltering children count](https://reporting.openchs.org/question/326)
 
 **Columns (along with logic for columns except the basic ones):**
 
