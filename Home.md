@@ -322,7 +322,7 @@ This list gives the faltering children in the area.
 
 **Criteria/Logic for data:** 
 
-In this gives the list of all the falter children. It checks the faltering status in the last visit. It has all the non-exited children in the given date range. You can check for falter logic [here](https://openchs.readme.io/docs/growth-faltering-logic). 
+In this gives the list of all the falter children. It checks the faltering status in the last visit in the selected date range. It has all the non-exited children in the given date range. You can check for falter logic [here](https://openchs.readme.io/docs/growth-faltering-logic). 
 
 **Title of Report in Metabase:** [CK Growth Faltering](https://reporting.openchs.org/question/198)
 
@@ -368,17 +368,38 @@ This report is used to get the list of severly underweight children as of any gi
 
 **Criteria/Logic for data:**
 
+This report shows all the child with WFA status `Severely Underweight` in the selected date range. It shows all the non-exited children in the date range. 
+
 **Title of Report in Metabase:** [CK Severely underweight children](https://reporting.openchs.org/question/179)
 
 **Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
 |:--------|-----|
-|||
-|||
-|||
-|||
-|||
+|Area|Program Area, where the child belongs to|
+|Full Name|Name of child|
+|MyCHI ID|MyCHI Id of child|
+|Age|Age of child|
+|Date Of Birth|DOB of child|
+|Gender|Gender of Child|
+|Mother's Name|Name of the mother of child|
+|Husband/Father's Name|Name of the father of child|
+|Address|Address of child's house|
+|Registration Date||
+|Phone Number||
+|Alternate Phone Number||
+|Inactive||
+|Latest Encounter Date||
+|Latest Weight||
+|Latest Height||
+|Latest WFA zscore||
+|Latest WFA Status||
+|Enrolment Date||
+|Time since enrolment||
+|Exit Status||
+|Exit Date||
+|Individual Id||
+|Mother's MyChi ID||
 
 **Filter:** 
 
