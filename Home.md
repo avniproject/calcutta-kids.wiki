@@ -368,7 +368,7 @@ This report is used to get the list of severly underweight children as of any gi
 
 **Criteria/Logic for data:**
 
-This report shows all the child with WFA status `Severely Underweight` in the selected date range. It shows all the non-exited children in the date range. 
+This report shows all the child with WFA status `Severely Underweight` as of the selected date. It shows all the non-exited children as of selected the date. 
 
 **Title of Report in Metabase:** [CK Severely underweight children](https://reporting.openchs.org/question/179)
 
@@ -385,27 +385,25 @@ This report shows all the child with WFA status `Severely Underweight` in the se
 |Mother's Name|Name of the mother of child|
 |Husband/Father's Name|Name of the father of child|
 |Address|Address of child's house|
-|Registration Date||
-|Phone Number||
-|Alternate Phone Number||
-|Inactive||
-|Latest Encounter Date||
-|Latest Weight||
-|Latest Height||
-|Latest WFA zscore||
-|Latest WFA Status||
-|Enrolment Date||
-|Time since enrolment||
-|Exit Status||
-|Exit Date||
-|Individual Id||
-|Mother's MyChi ID||
+|Registration Date|Date when the child got registered in the system for the first time|
+|Phone Number|Phone number provided at the time of registration|
+|Alternate Phone Number|Alternate Phone number provided at the time of registration|
+|Inactive|(Yes/No) based on the answer given at the time of registration|
+|Latest Encounter Date|Last encounter as of the selected date|
+|Latest Weight|Last weight captured as of the selected date in Child GMP|
+|Latest Height|Last height captured as of the selected date in Child GMP|
+|Latest WFA zscore|Last WFA z-score in the last GMP encounter as of the selected date|
+|Latest WFA Status|Last WFA status in the last GMP encounter as of the selected date|
+|Enrolment Date|Date when the child got enrolled in the child program|
+|Time since enrolment|Time in month and year since the child got enrolled in the child program|
+|Individual Id|Id given by system|
+|Mother's MyChi ID|MyCHI Id of the mother of child|
 
 **Filter:** 
 
-Catchment Name:
+Catchment Name: the cases can e filtered base don Area i.e. 1,2,3,99.
 
-As of date:
+As of date: User can filter by date by choosing the date.
 
 ## Monthly Report - Community meetup attendance
 
@@ -415,19 +413,37 @@ List of indicators for Monthly staff Meeting.
 
 **Criteria/Logic for data:**
 
+
+
 **Title of Report in Metabase:** [Community meetup Attendance](https://reporting.openchs.org/question/194)
 
 **Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
 |:--------|-----|
-|||
-|||
-|||
-|||
-|||
+|Planned Visit date||
+|Area||
+|Full Name||
+|MyChi ID||
+|Date of Birth||
+|Age||
+|Gender||
+|Program||
+|Husband or father||
+|Mother's Name||
+|Mother's MyChi ID||
+|Address||
+|Registration date||
+|Phone Number||
+|Alternate Phone Number||
+|Cancel Reason||
+|Meeting Attendance||
 
 **Filter:** 
+
+User can filter the cases by date range.
+
+Start Date and End Date:
 
 ## Due Visits - Use for Pregnant Women and Mothers
 
