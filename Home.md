@@ -10,7 +10,7 @@
 
 **5.** [Monthly Report - Count of Severe Faltering Children](https://github.com/OpenCHS/calcutta-kids/wiki/Home/#monthly-report---severe-children-count)
 
-**6.** [Monthly Report - GMP Report](https://github.com/OpenCHS/calcutta-kids/wiki#gmp-report)
+**6.** [Monthly Report - GMP Report](https://github.com/OpenCHS/calcutta-kids/wiki#monthly-report-gmp-report)
 
 **7.** [Monthly Report - Immunisation Eligible and completed](https://github.com/OpenCHS/calcutta-kids/wiki#monthly-report---immunizations-due-and-completed)
 
@@ -193,7 +193,6 @@ All the cases scheduled in a date range are there and out of scheduled for how m
 |Encounter|Name of program encounter|
 |Scheduled|How many encounters are scheduled for that encounter in given date range|
 |Weighted (Completed)|No of encounters that are done or weight is taken in case of GMP|
-|Canceled|No of encounter that are cancelled in the given date range|
 |Present| Number of indivuduals present in the community during GMP visit (i.e. not away at village)|
 |Absent for GMP|Number of individuals that did not came for scheduled encounter|
 |Away at Village|Number of individuals that are not there in the community when the GMP visit was scheduled|
