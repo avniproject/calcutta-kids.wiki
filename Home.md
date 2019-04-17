@@ -567,16 +567,20 @@ Area: List of Areas/Catchment of program Areas (1,2,3,99)
 
 **Criteria/Logic for data:**
 
+
+
 **Title of Report in Metabase:** [Monthly Report – Pregnant Woman’s Weight Gain](https://reporting.openchs.org/question/378)
 
 **Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
 |:--------|-----|
-|||
-|||
-|||
-|||
-|||
+|Area|List of Area under CK program|
+|Total Attended|Total ANC attended the GMP for weight|
+|Weight Gain|Number of women gained weight i.e weight has been increased from the last visit|
+|Weight Loss|Number of women lose weight i.e weight has been decreased from the last visit|
+|No Change|Number of women for them there is no change in weight i.e weight is same from the last visit|
 
 **Filter:** 
+
+Month Start & Month End date: User can filter the cases by Month (This is mandatory, user need to select a month range to see the data).
