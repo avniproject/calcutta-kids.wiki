@@ -193,8 +193,8 @@ All the cases scheduled in a date range are there and out of scheduled for how m
 |Encounter|Name of program encounter|
 |Scheduled|How many encounters are scheduled for that encounter in given date range|
 |Weighted (Completed)|No of encounters that are done or weight is taken in case of GMP|
-|Present| Number of indivuduals present in the community during GMP visit (i.e. not away at village)|
-|Absent for GMP|Number of individuals that did not came for scheduled encounter|
+|Present in FB| Number of individuals present in the community during GMP visit (i.e. enrolled - away at village)|
+|Absent for GMP|Number of individuals that did not come for the scheduled encounter (Present - weighed)|
 |Away at Village|Number of individuals that are not there in the community when the GMP visit was scheduled|
 
 **Filter:** 
