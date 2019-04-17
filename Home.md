@@ -412,7 +412,11 @@ List of indicators for Monthly staff Meeting.
 
 **Criteria/Logic for data:**
 
+• It shows the list of all the Child Home Visit and ANC Home Visit planned in that date range
 
+• The total attended community meeting is Where “Meeting Attendance = Yes”
+
+• The list shows all the non-exited cased in the selected date range. 
 
 **Title of Report in Metabase:** [Community meetup Attendance](https://reporting.openchs.org/question/194)
 
@@ -420,29 +424,27 @@ List of indicators for Monthly staff Meeting.
 
 |Column|Description|
 |:--------|-----|
-|Planned Visit date||
-|Area||
-|Full Name||
-|MyChi ID||
-|Date of Birth||
-|Age||
-|Gender||
-|Program||
-|Husband or father||
-|Mother's Name||
-|Mother's MyChi ID||
-|Address||
-|Registration date||
-|Phone Number||
-|Alternate Phone Number||
-|Cancel Reason||
-|Meeting Attendance||
+|Planned Visit date|Date of visit scheduled|
+|Area|Program Area, where the child belongs to|
+|Full Name|Name of child|
+|MyCHI ID|MyCHI Id of child|
+|Date of Birth|DOB of individual|
+|Age|Age of individual|
+|Gender|Gender of individual|
+|Program|Program in which an individual has enrolled i.e. Child or Pregnancy|
+|Husband or father|Name of Husband or Father of individual|
+|Mother's Name|Name of Mother of individual|
+|Mother's MyChi ID|MyChi Id of mother in case of child program|
+|Address|Address of individual's house (i.e. House Number)|
+|Registration date|Date when the child got registered in the system for the first time|
+|Phone Number|Phone number provided at the time of registration|
+|Alternate Phone Number|Alternate Phone number provided at the time of registration|
+|Cancel Reason|Reason of visit cancellation in case visit is being cancelled|
+|Meeting Attendance|Whether the meeting was attended by individual or not (Yes/No)|
 
 **Filter:** 
 
-User can filter the cases by date range.
-
-Start Date and End Date:
+Start Date and End Date: User can filter the cases by date range.
 
 ## Due Visits - Use for Pregnant Women and Mothers
 
