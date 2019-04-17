@@ -182,7 +182,7 @@ List of indicators for Monthly Board Meeting.
 
 All the cases scheduled in a date range are there and out of scheduled for how many GMP is done. (For pregnancy and Chld both)
 
-**Title of Report in Metabase:** GMP Report (https://reporting.openchs.org/question/336)
+**Title of Report in Metabase:** Monthly Report - GMP Report(https://reporting.openchs.org/question/336)
 
 ### Columns (along with logic for columns except for the basic ones): 
 
