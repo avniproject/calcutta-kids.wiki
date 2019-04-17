@@ -549,29 +549,31 @@ Area: List of Areas/Catchment of program Areas (1,2,3,99)
 
 **Criteria/Logic for data:**
 
+This report is used by program coordinator or supervisor to keep a track of encounters done in a selected date range. This shows the list of users and encounters done by these users by encounter type.
+
 **Title of Report in Metabase:** [User wise Worklog](https://reporting.openchs.org/question/185)
 
-**Columns (along with logic for columns except the basic ones):**
+**Columns (along with logic for columns except for the basic ones):**
 
 |Column|Description|
 |:--------|-----|
-|||
-|||
-|||
-|||
-|||
+|name|Name of User|
+|format|Name of Encounter Type|
+|count|Number of encounters done against each encounter type|
 
 **Filter:** 
+
+Encounter Start and Encounter End date: User can filter the cases by date range of encounter done.
 
 ## Monthly Report – Pregnant Woman’s Weight Gain
 
 **Criteria/Logic for data:**
 
-
+This report shows the number of pregnant women gaining or losing weight during pregnancy.
 
 **Title of Report in Metabase:** [Monthly Report – Pregnant Woman’s Weight Gain](https://reporting.openchs.org/question/378)
 
-**Columns (along with logic for columns except the basic ones):**
+**Columns (along with logic for columns except for the basic ones):**
 
 |Column|Description|
 |:--------|-----|
