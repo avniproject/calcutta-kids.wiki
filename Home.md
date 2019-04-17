@@ -425,7 +425,7 @@ List of indicators for Monthly staff Meeting.
 |Column|Description|
 |:--------|-----|
 |Planned Visit date|Date of visit scheduled|
-|Area|Program Area, where the child belongs to|
+|Area|Program Area, where the individual belongs to|
 |Full Name|Name of child|
 |MyCHI ID|MyCHI Id of child|
 |Date of Birth|DOB of individual|
@@ -456,39 +456,75 @@ This is the duelist used for planning the visits of pregnant women and mothers
 
 **Title of Report in Metabase:** [Due visits - Use for Pregnant Women and Mothers](https://reporting.openchs.org/question/177)
 
-**Columns (along with logic for columns except the basic ones):**
+**Columns (along with logic for columns except for the basic ones):**
 
 |Column|Description|
 |:--------|-----|
-|||
-|||
-|||
-|||
-|||
+|Area|Program Area, where the individula belongs to|
+|MyChi Id|MyCHI Id of individual|
+|Full Name|Full Name of individual|
+|Date Of Birth|DOB of individual|
+|Address|Address of individual (i.e. House Number)|
+|Floor|Which floor the individual is staying|
+|Phone Number|Phone number provided at the time of registration|
+|Program|Program in which an individual has enrolled i.e. Mother or Pregnancy|
+|Encounter|Name of encounter that is scheduled|
+|Scheduled On|Date when the visit is scheduled|
 
 **Filter:** 
+
+Start Date & End Date: User can filter the cases by date range.
+
+Program: List of the program i.e. Child, Pregnancy, Mother
+
+Catchment: List of Areas/Catchment of program Areas (1,2,3,99) 
+
+Encounter: List of all the encounters under each program.
 
 ## New enrolment between 2 dates
 
 **Criteria/Logic for data:**
 
+This shows the list of enrolments done in all the programs in the selected date range from the filter.
+
 **Title of Report in Metabase:** [New Enrolments between 2 dates](https://reporting.openchs.org/question/173)
 
-**Columns (along with logic for columns except the basic ones):**
+**Columns (along with logic for columns except for the basic ones):**
 
 |Column|Description|
 |:--------|-----|
-|||
-|||
-|||
-|||
-|||
+|Area|Program Area, where the individual belongs to|
+|Full Name|Full Name of individual|
+|MyChi Id|MyCHI Id of individual|
+|Date of Birth|DOB of individual|
+|Age|Age of individual|
+|Gender|Gender of individual|
+|Husband or father|Name of Husband or Father of individual|
+|Address|House number of individual|
+|Floor|Which floor the individual is staying|
+|Registration Date|Date when the child got registered in the system for the first time|
+|Phone Number|Phone number provided at the time of registration|
+|Alternate Phone Number|Alternate Phone number provided at the time of registration|
+|Inactive for last 5 months|If the last encounter was done before 5 months or in case there is not encounter if enrolment was done before 5 months then in this column will be marked as `YES`|
+|Birth Weight (Kg)|Birth weight of the child (that will be there in case of child enrolment)|
+|Program|Name of Program in which the individual is enrolled|
+|Enrolment Date|Date of Enrolment|
+|Last Visit Date|Date of the last visit|
+|Visit till date|Number of visits done till date|
 
 **Filter:** 
+
+Catchment: List of Areas/Catchment of program Areas (1,2,3,99) 
+
+Operational Program Name: List of the program i.e. Child, Pregnancy, Mother
+
+Enrolment Start Date and Enrolment End Date: User can filter the cases by date range of enrolment.
 
 ## SES survey duelist
 
 **Criteria/Logic for data:**
+
+This report gives the list of all SES form due for the current year.
 
 **Title of Report in Metabase:** [SES Survey due list](https://reporting.openchs.org/question/182)
 
@@ -496,13 +532,18 @@ This is the duelist used for planning the visits of pregnant women and mothers
 
 |Column|Description|
 |:--------|-----|
-|||
-|||
-|||
-|||
-|||
+|MyChi Id|MyChi Id of individual|
+|Full Name|Full name of individual|
+|Date of Birth|DOB of individual|
+|Area|Program Area, where the individual belongs to|
+|Household Number|Household number of individual|
+|Phone Number|Phone number provided at the time of registration|
 
 **Filter:** 
+
+In current Year: It gives the different options of filter the list of current years SES form due list
+
+Area: List of Areas/Catchment of program Areas (1,2,3,99) 
 
 ## User-wise work log
 
