@@ -538,6 +538,8 @@ This report gives the list of all SES form due for the current year.
 |Area|Program Area, where the individual belongs to|
 |Household Number|Household number of individual|
 |Phone Number|Phone number provided at the time of registration|
+|Last SES Date (Current Enrolment)|Date of last SES done for current programme enrolled (if any)|
+|Last SES Date (Past Enrolment)|Date of last SES done for past programme enrolled (if any)|
 
 **Filter:** 
 
