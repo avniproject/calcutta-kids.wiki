@@ -12,7 +12,7 @@
 
 **6.** [Monthly Report - GMP Report](https://github.com/OpenCHS/calcutta-kids/wiki#monthly-report-gmp-report)
 
-**7.** [Monthly Report - Immunisation Eligible and completed](https://github.com/OpenCHS/calcutta-kids/wiki#monthly-report---immunizations-due-and-completed)
+**7.** [Monthly Report - Immunisation Eligible and completed](https://github.com/OpenCHS/calcutta-kids/wiki#monthly-report---immunizations-eligible-and-completed)
 
 **8.** [Child Visit duelist](https://github.com/OpenCHS/calcutta-kids/wiki#child-visit-duelist)
 
