@@ -6,9 +6,9 @@
 
 **3.** [Monthly Board Meeting Report](https://github.com/OpenCHS/calcutta-kids/wiki#board-meeting-report)
 
-**4.** [Monthly Report - Count of Moderate Faltering Children](https://github.com/OpenCHS/calcutta-kids/wiki/Home/#monthly-report---count-of-moderate-faltering-children)
+**4.** [Monthly Report - Count of Moderate Faltering Children](https://github.com/OpenCHS/calcutta-kids/wiki#monthly-report---count-of-moderate-faltering-children)
 
-**5.** [Monthly Report - Count of Severe Faltering Children](https://github.com/OpenCHS/calcutta-kids/wiki/Home/#monthly-report---severe-children-count)
+**5.** [Monthly Report - Count of Severe Faltering Children](https://github.com/OpenCHS/calcutta-kids/wiki#monthly-report---severe-children-count)
 
 **6.** [Monthly Report - GMP Report](https://github.com/OpenCHS/calcutta-kids/wiki#monthly-report-gmp-report)
 
