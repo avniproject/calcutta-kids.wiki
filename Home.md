@@ -363,11 +363,11 @@ Catchment Name: Filter by catchment.
 
 **Context/Purpose of the report**
 
-This report is used to get the list of severly underweight children as of any given date.
+This report is used to get the list of severely underweight children as of any given date. 
 
 **Criteria/Logic for data:**
 
-This report shows all the child with WFA status `Severely Underweight` as of the selected date. It shows all the non-exited children as of selected the date. 
+This report shows all the child with WFA status `Severely Underweight` as of the selected date. It shows all the non-exited children as of selected the date. For eg: If we select the date '01-09-2019' then it will show all the children that are currently in the category of 'Severely underweight' based on their last weight taken and that last weight can be taken any time before or on '01-09-2019'.
 
 **Title of Report in Metabase:** [CK Severely underweight children](https://reporting.openchs.org/question/179)
 
