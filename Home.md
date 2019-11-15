@@ -107,7 +107,7 @@ List of indicators for Monthly Board Meeting.
 |Number of Low Birth Weight babies born to CK|program - child, Form - Child enrollment, Question - Was mother associated with CK during Pregnancy? Answer = Yes Form - birth form, fields - date of birth and birth weight|
 |Number of CK babies born with birth weight of 2.5 kgs and above|program - child, Form - Child enrollment, Question - Was mother associated with CK during Pregnancy? Answer = Yes, Form - birth form, fields - date of birth and birth weight|
 |Number of LBW babies born without CKT's intervention|program - child, Form - Child enrollment, Question - Was mother associated with CK during Pregnancy? Answer = No, Form - birth form, fields - date of birth and birth weight|
-|Number of severely malnourished children|program - child, last calculated weight for age = 3, exit date > selected end date|
+|Number of severely malnourished children|program - child, last calculated weight for age = 3, exit date > selected end date. It will cpount the children that are identified as severely malnourished in the given date range. i.e. the last weight is laken between the given date range.|
 |Number of severe children of last GMP who graduated to moderate this month|Program - Child, Form - Child GMP Latest weight for age = weight for age from the GMP encounter whose encounter_date_time falls within the selected date range, Previous weight for age = weight for age from the last GMP encounter at any time prior to the selected month. Count all children whose latest weight for age = 2 and previous weight for age = 3|
 |Number of moderate children of last GMP who graduate to Mild this month|Program - Child, Form - Child GMP Latest weight for age = weight for age from the GMP encounter whose encounter_date_time falls within the selected date range, Previous weight for age = weight for age from the last GMP encounter at any time prior to the selected month. Count all children whose latest weight for age = 1 and previous weight for age = 2|
 |Number of Mild children of last GMP who graduate to Normal this month|Program - Child, Form - Child GMP, Latest weight for age = weight for age from the GMP encounter whose encounter_date_time falls within the selected date range, Previous weight for age = weight for age from the last GMP encounter at any time prior to the selected month, Count all children whose latest weight for age = 0 and previous weight for age = 1|
@@ -367,7 +367,7 @@ This report is used to get the list of severely underweight children as of any g
 
 **Criteria/Logic for data:**
 
-This report shows all the child with WFA status `Severely Underweight` as of the selected date. It shows all the non-exited children as of selected the date. For eg: If we select the date '01-09-2019' then it will show all the children that are currently in the category of 'Severely underweight' based on their last weight taken and that last weight can be taken any time before or on '01-09-2019'.
+This report shows all the child with WFA status `Severely Underweight` as of the selected date. It shows all the non-exited children as of selected the date. For eg: If we select the date '01-09-2019' then it will show all the children that are currently in the category of 'Severely underweight' based on their last weight taken and that last weight can be taken any time before or on '01-09-2019'. If there is no date selected it will show the data as of 'today'.
 
 **Title of Report in Metabase:** [CK Severely underweight children](https://reporting.openchs.org/question/179)
 
