@@ -40,6 +40,8 @@
 
 **20.** [ANC GMP weight loss](https://github.com/OpenCHS/calcutta-kids/wiki#pregnant-womananc-weight-gain-status)
 
+**21.** Monthly Report - Normal Children
+
 ## Active Children List
 
 **Criteria / Logic for data**
