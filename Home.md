@@ -638,3 +638,15 @@ Month Start & Month End date: User can filter the cases by Month (This is mandat
 |||
 
 **Filters:**
+
+## Monthly Report - Normal Children
+
+**Criteria / Logic for data**
+
+**Title of Report in Metabase:** [Monthly Report - Normal Children](https://reporting.openchs.org/question/603)
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|:--------|-----|
+|||
