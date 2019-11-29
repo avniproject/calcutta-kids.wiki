@@ -34,6 +34,12 @@
 
 **17.** [Monthly Report – Pregnant Woman’s Weight Gain](https://github.com/OpenCHS/calcutta-kids/wiki#monthly-report--pregnant-womans-weight-gain)
 
+**18.** Active Mother List 
+
+**19.** Active Pregnant Woman List 
+
+**20.** Pregnant Woman/ANC weight Gain status
+
 ## Active Children List
 
 **Criteria / Logic for data**
@@ -588,3 +594,9 @@ This report shows the number of pregnant women gaining or losing weight during p
 **Filter:** 
 
 Month Start & Month End date: User can filter the cases by Month (This is mandatory, user need to select a month range to see the data).
+
+## Active Mother List 
+
+## Active Pregnant Woman List 
+
+## Pregnant Woman/ANC weight Gain status
