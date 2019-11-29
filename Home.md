@@ -34,11 +34,11 @@
 
 **17.** [Monthly Report – Pregnant Woman’s Weight Gain](https://github.com/OpenCHS/calcutta-kids/wiki#monthly-report--pregnant-womans-weight-gain)
 
-**18.** Active Mother List 
+**18.** [Active Mother List](https://github.com/OpenCHS/calcutta-kids/wiki#active-mother-list) 
 
-**19.** Active Pregnant Woman List 
+**19.** [Active Pregnant Woman List](https://github.com/OpenCHS/calcutta-kids/wiki#active-pregnant-woman-list) 
 
-**20.** Pregnant Woman/ANC weight Gain status
+**20.** [ANC GMP weight loss](https://github.com/OpenCHS/calcutta-kids/wiki#pregnant-womananc-weight-gain-status)
 
 ## Active Children List
 
@@ -597,6 +597,42 @@ Month Start & Month End date: User can filter the cases by Month (This is mandat
 
 ## Active Mother List 
 
+**Criteria / Logic for data**
+
+**Title of Report in Metabase:** [Active Mother List](https://reporting.openchs.org/question/604)
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|:--------|-----|
+|||
+
+**Filters:**
+
 ## Active Pregnant Woman List 
 
-## Pregnant Woman/ANC weight Gain status
+**Criteria / Logic for data**
+
+**Title of Report in Metabase:** [Active Pregnant Woman List ](https://reporting.openchs.org/question/601)
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|:--------|-----|
+|||
+
+**Filters:**
+
+## ANC GMP weight loss
+
+**Criteria / Logic for data**
+
+**Title of Report in Metabase:** [ANC GMP Weight Loss](https://reporting.openchs.org/question/602)
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|:--------|-----|
+|||
+
+**Filters:**
