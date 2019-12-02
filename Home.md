@@ -633,7 +633,7 @@ Mother Name: Search box to search the mother by her Name
 
 **Criteria / Logic for data**
 
-This result shows the list of all the pregnant women currently enrolled in the pregnancy program. 
+This result shows the list of all the pregnant women currently enrolled in the pregnancy program and Outcome (Delivery and Abortion) encounter is not done for the woman. 
 
 **Title of Report in Metabase:** [Active Pregnant Woman List ](https://reporting.openchs.org/question/601)
 
