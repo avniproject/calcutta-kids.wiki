@@ -609,8 +609,8 @@ This result shows the list of all the women currently enrolled in the mother pro
 
 |Column|Description|
 |:--------|-----|
-|Area||
-|(Mother)MyCHI Id||
+|Area|Name of Area|
+|(Mother)MyCHI Id|MyCHI id of Mother |
 |Mother's Name||
 |(Child) MyCHI Id||
 |Child Full Name||
@@ -623,11 +623,11 @@ This result shows the list of all the women currently enrolled in the mother pro
 
 **Filters:**
 
-Catchment:
+Catchment: Area name 1/2/3/99
 
-Child Name:
+Child Name: Search box to search the mother by her child's Name
 
-Mother Name:
+Mother Name: Search box to search the mother by her Name
 
 ## Active Pregnant Woman List 
 
@@ -637,29 +637,29 @@ This result shows the list of all the pregnant women currently enrolled in the p
 
 **Title of Report in Metabase:** [Active Pregnant Woman List ](https://reporting.openchs.org/question/601)
 
-**Columns (along with logic for columns except the basic ones):**
+**Columns (along with logic for columns except for the basic ones):**
 
 |Column|Description|
 |:--------|-----|
-|Area||
-|Mychi ID||
-|Name||
-|Father/Husband||
-|Age||
-|Address||
-|Floor||
-|Contact Number||
-|LMP||
-|EDD||
-|Program Enrolment Date||
+|Area|Area Name- 1/2/3/99|
+|Mychi ID|MyCHI Id of pregnant woman|
+|Name|Name of Pregnant Woman|
+|Father/Husband|Name of Father or Husband of Pregnant woman|
+|Age|Age of pregnant woman|
+|Address|Full address of Pregnant woman|
+|Floor|House floor of pregnant woman|
+|Contact Number|Contact Number of the pregnant woman given in the registration form|
+|LMP|Date of Last menstrual period|
+|EDD|Estimated date of Delivery based on given LMP|
+|Program Enrolment Date|Enrolment date of the pregnant woman in pregnancy program.|
 
 **Filters:**
 
-EDD:
+EDD: Filter by Estimated Date of Delivery
 
-Catchment:
+Catchment: Name of Catchment
 
-Name:
+Name: This is a search box. User can search a pregnant woman by her name. 
 
 ## ANC GMP weight loss
 
@@ -673,35 +673,44 @@ In this report, the cases will be shown where the pregnant woman is not gaining 
 
 |Column|Description|
 |:--------|-----|
-|Area||
-|MyCHI Id||
-|Full Name||
-|Age||
-|Address||
-|Phone Number||
-|Second Last GMP weight||
-|Second Last GMP Date||
-|Latest GMP weight||
-|Latest GMP Date||
+|Area|Catchment|
+|MyCHI Id|Mychi ID if pregnant woman|
+|Full Name|Name of Pregnant woman|
+|Age|Age of Pregnant woman|
+|Address|Full address of pregnant woman|
+|Phone Number|Phone number given in the registration form|
+|Second Last GMP weight|Weight of pregnant during the second last GMP visit|
+|Second Last GMP Date|Date of second last GMP visit|
+|Latest GMP weight|Weight of pregnant during the last GMP visit|
+|Latest GMP Date|Date of last GMP visit|
+|Weight Loss|Weight of pregnant during the second last GMP visit - Weight of pregnant during the last GMP visit|
 
 **Filters:**
 
-Catchment:
+Catchment: Area Number 1/2/3/99.
 
-Name:
+Name: This is a search box. User can search by Name of the pregnant woman.
 
-Weight Loss:
+Weight Loss: This is a search box, where the user can put the weight difference from last GMP to this GMP and data will be filtered accordingly. 
 
 ## Monthly Report - Normal Children
 
 **Criteria / Logic for data**
 
-
+This report is used for the monthly staff meeting. This report shows the number of children with Normal status in the selected month's GMP visit.
 
 **Title of Report in Metabase:** [Monthly Report - Normal Children](https://reporting.openchs.org/question/603)
 
-**Columns (along with logic for columns except the basic ones):**
+**Columns (along with logic for columns except for the basic ones):**
 
 |Column|Description|
 |:--------|-----|
-|||
+|Catchment| Area number|
+|Number of Normal Children in GMP|Count of children present (not exited) in the child program in the selected period whose weight was taken in that period (child GMP) and WFA status as of that encounter = 1 and faltering = No|
+|Number of New children enrolled as Normal|count of children whose enrolment date is between the selected date and GMP encounter date is between the selected date and exit date > encounter date and WFA from enrolment = 1|
+
+**Filter:**
+
+Month Start Date and End Date: 
+
+User can filter the cases by Month (This is mandatory, user need to select a month range to see the data).
