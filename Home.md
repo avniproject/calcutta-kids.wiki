@@ -611,15 +611,15 @@ This result shows the list of all the women currently enrolled in the mother pro
 |:--------|-----|
 |Area|Name of Area|
 |(Mother)MyCHI Id|MyCHI id of Mother |
-|Mother's Name||
-|(Child) MyCHI Id||
-|Child Full Name||
-|Husband Name||
-|Age of Mother||
-|Address||
-|Floor||
-|Contact Number||
-|Program Enrolment Date||
+|Mother's Name|Name of Mother|
+|(Child) MyCHI Id|MyCHI Id of Child of that mother|
+|Child Full Name|Name of child|
+|Husband Name|Name of Husband of Mother|
+|Age of Mother|Age of Mother|
+|Address|Full Address of Mother|
+|Floor|Floor of the house of mother|
+|Contact Number|Contact number of Mother provided at the time of registration|
+|Program Enrolment Date|Date of Enrolment of mother in mother program|
 
 **Filters:**
 
