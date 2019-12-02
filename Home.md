@@ -601,19 +601,39 @@ Month Start & Month End date: User can filter the cases by Month (This is mandat
 
 **Criteria / Logic for data**
 
+This result shows the list of all the women currently enrolled in the mother program. 
+
 **Title of Report in Metabase:** [Active Mother List](https://reporting.openchs.org/question/604)
 
-**Columns (along with logic for columns except the basic ones):**
+**Columns (along with logic for columns except for the basic ones):**
 
 |Column|Description|
 |:--------|-----|
-|||
+|Area||
+|(Mother)MyCHI Id||
+|Mother's Name||
+|(Child) MyCHI Id||
+|Child Full Name||
+|Husband Name||
+|Age of Mother||
+|Address||
+|Floor||
+|Contact Number||
+|Program Enrolment Date||
 
 **Filters:**
+
+Catchment:
+
+Child Name:
+
+Mother Name:
 
 ## Active Pregnant Woman List 
 
 **Criteria / Logic for data**
+
+This result shows the list of all the pregnant women currently enrolled in the pregnancy program. 
 
 **Title of Report in Metabase:** [Active Pregnant Woman List ](https://reporting.openchs.org/question/601)
 
@@ -621,27 +641,62 @@ Month Start & Month End date: User can filter the cases by Month (This is mandat
 
 |Column|Description|
 |:--------|-----|
-|||
+|Area||
+|Mychi ID||
+|Name||
+|Father/Husband||
+|Age||
+|Address||
+|Floor||
+|Contact Number||
+|LMP||
+|EDD||
+|Program Enrolment Date||
 
 **Filters:**
+
+EDD:
+
+Catchment:
+
+Name:
 
 ## ANC GMP weight loss
 
 **Criteria / Logic for data**
 
-**Title of Report in Metabase:** [ANC GMP Weight Loss](https://reporting.openchs.org/question/602)
+In this report, the cases will be shown where the pregnant woman is not gaining any weight or losing weight in a month or more. In this report, the cases will be shown if more than one GMP visits are done.
+
+**Title of Report in Metabase:** [ANC GMP Weight Loss Status](https://reporting.openchs.org/question/602)
 
 **Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
 |:--------|-----|
-|||
+|Area||
+|MyCHI Id||
+|Full Name||
+|Age||
+|Address||
+|Phone Number||
+|Second Last GMP weight||
+|Second Last GMP Date||
+|Latest GMP weight||
+|Latest GMP Date||
 
 **Filters:**
+
+Catchment:
+
+Name:
+
+Weight Loss:
 
 ## Monthly Report - Normal Children
 
 **Criteria / Logic for data**
+
+
 
 **Title of Report in Metabase:** [Monthly Report - Normal Children](https://reporting.openchs.org/question/603)
 
